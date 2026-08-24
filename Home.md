@@ -1,4 +1,4 @@
-# 布鲁斯控制台[alt](https://github.com/AmicusMarco/Bruce-Control/blob/main/BLS.png)
+# 布鲁斯控制台![alt](https://github.com/AmicusMarco/Bruce-Control/blob/main/BLS.png)
 
 **布鲁斯控制台**（Bruce Console）是一款运行于 Windows 平台的仿生机械人偶上位机控制软件。
 它通过**串口通信**与下位机硬件连接，实时捕捉用户的鼠标移动并转换为眼球运动指令，
